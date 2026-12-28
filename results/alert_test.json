@@ -1,0 +1,14 @@
+{
+  "note": "Simulated data",
+  "false_alarms_on_100_ordinary_days": 6,
+  "kano_silent": {
+    "caught_on_100_days": 100,
+    "usual_minutes_to_alert": 20.0,
+    "slowest_minutes": 30
+  },
+  "lagos_surge": {
+    "caught_on_100_days": 100,
+    "usual_minutes_to_alert": 15.0,
+    "slowest_minutes": 25
+  }
+}

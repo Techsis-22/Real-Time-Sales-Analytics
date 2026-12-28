@@ -1,0 +1,9 @@
+{
+  "note": "Simulated data",
+  "orders": 4229,
+  "amount": 34586800,
+  "messages": 4329,
+  "sent_twice": 83,
+  "late": 212,
+  "broken": 17
+}
